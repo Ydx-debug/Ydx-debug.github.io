@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>AeroCarbon Lite · 社区家庭端</title>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="phone">
+  <!-- 状态栏 -->
+  <div class="statusbar">
+    <span class="sb-time">9:41</span>
+    <span class="sb-icons">
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      <span class="sb-battery">86%</span>
+    </span>
+  </div>
+
+  <!-- 应用内容区 -->
+  <div class="app" id="app">
+
+    <!-- ============ 首页 ============ -->
+    <section class="page active" id="page-home">
+      <header class="appbar">
+        <div class="appbar-title">
+          <div class="hi">早上好，低碳家庭 👋</div>
+          <div class="sub">阳光社区 · 3 号楼</div>
+        </div>
+        <div class="appbar-avatar">绿</div>
+      </header>
+
+      <div class="scroll">
+        <!-- 碳足迹总览 -->
+        <div class="card hero">
+          <div class="hero-label">家庭累计碳减排</div>
+          <div class="hero-value">1,286 <span class="unit">kg CO₂e</span></div>
+          <div class="hero-equ">≈ 种下 <b>70</b> 棵成年乔木</div>
+          <div class="hero-bar"><i style="width:62%"></i></div>
+          <div class="hero-foot">距本月目标还差 214 kg</div>
+        </div>
+
+        <!-- 今日能耗 -->
+        <div class="grid3">
+          <div class="mini"><div class="mini-ico">⚡</div><div class="mini-v">8.4<small>kWh</small></div><div class="mini-l">今日用电</div></div>
+          <div class="mini"><div class="mini-ico">💧</div><div class="mini-v">0.26<small>m³</small></div><div class="mini-l">今日用水</div></div>
+          <div class="mini"><div class="mini-ico">🔥</div><div class="mini-v">0.7<small>m³</small></div><div class="mini-l">今日燃气</div></div>
+        </div>
+
+        <!-- 成就 -->
+        <div class="card">
+          <div class="card-h"><span>低碳成就</span><span class="tag">Lv.4 节能先锋</span></div>
+          <div class="badges">
+            <div class="badge">🌱<span>新手上路</span></div>
+            <div class="badge">♻️<span>分类达人</span></div>
+            <div class="badge">🚲<span>绿色出行</span></div>
+            <div class="badge lock">🔒<span>减碳王者</span></div>
+          </div>
+        </div>
+
+        <!-- 社区排名预览 -->
+        <div class="card">
+          <div class="card-h"><span>社区减排榜</span><span class="more" data-go="community">查看 ›</span></div>
+          <div class="rank-row"><span class="rk">1</span><span class="rn">3号楼 张女士</span><span class="rv">2,010 kg</span></div>
+          <div class="rank-row"><span class="rk">2</span><span class="rn">5号楼 低碳达人李先生</span><span class="rv">1,640 kg</span></div>
+          <div class="rank-row me"><span class="rk">3</span><span class="rn">我的家庭</span><span class="rv">1,286 kg</span></div>
+          <div class="rank-row"><span class="rk">4</span><span class="rn">2号楼 王阿姨</span><span class="rv">1,102 kg</span></div>
+          <div class="rank-row"><span class="rk">5</span><span class="rn">1号楼 刘同学</span><span class="rv">980 kg</span></div>
+        </div>
+
+        <!-- 全部功能九宫格 -->
+        <div class="card">
+          <div class="card-h"><span>全部功能</span><span class="tag">更多功能即将上线</span></div>
+          <div class="grid9">
+            <div class="g9" data-go="energy">⚡<span>能耗监测</span></div>
+            <div class="g9" data-go="carbon">🌍<span>碳足迹</span></div>
+            <div class="g9" data-go="tips">💡<span>节能建议</span></div>
+            <div class="g9" data-go="community">🏘️<span>社区低碳</span></div>
+            <div class="g9" data-go="consultant">🧑‍💼<span>规划师</span></div>
+            <div class="g9" data-go="rewards">🎁<span>碳普惠</span></div>
+            <div class="g9" data-go="report">📊<span>数据报告</span></div>
+            <div class="g9" data-go="profile">⚙️<span>我的</span></div>
+            <div class="g9" data-go="aiplan">🧠<span>AI方案</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 能耗监测 ============ -->
+    <section class="page" id="page-energy">
+      <header class="appbar"><div class="appbar-title"><div class="hi">能耗监测</div><div class="sub">智能设备接入</div></div></header>
+      <div class="scroll">
+        <div class="grid3">
+          <div class="mini"><div class="mini-ico">⚡</div><div class="mini-v">8.4<small>kWh</small></div><div class="mini-l">用电</div></div>
+          <div class="mini"><div class="mini-ico">💧</div><div class="mini-v">0.26<small>m³</small></div><div class="mini-l">用水</div></div>
+          <div class="mini"><div class="mini-ico">🔥</div><div class="mini-v">0.7<small>m³</small></div><div class="mini-l">燃气</div></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>用能时段分布</span></div>
+          <div class="bars">
+            <div class="bar"><i style="height:40%"></i><span>0</span></div>
+            <div class="bar"><i style="height:30%"></i><span>4</span></div>
+            <div class="bar"><i style="height:70%"></i><span>8</span></div>
+            <div class="bar"><i style="height:90%"></i><span>12</span></div>
+            <div class="bar"><i style="height:60%"></i><span>16</span></div>
+            <div class="bar"><i style="height:80%"></i><span>20</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>设备能耗明细</span><span class="more" data-go="energy">添加 ›</span></div>
+          <div class="dev"><span class="dev-ico">❄️</span><span class="dev-n">空调 A</span><span class="dev-v">2.1 kWh</span><span class="dev-s on">在线</span></div>
+          <div class="dev"><span class="dev-ico">🧊</span><span class="dev-n">冰箱</span><span class="dev-v">1.4 kWh</span><span class="dev-s on">在线</span></div>
+          <div class="dev"><span class="dev-ico">📺</span><span class="dev-n">电视</span><span class="dev-v">0.8 kWh</span><span class="dev-s off">离线</span></div>
+          <div class="dev"><span class="dev-ico">⚙️</span><span class="dev-n">非智能插座·手动</span><span class="dev-v">手动录入</span><span class="dev-s edit">去录入</span></div>
+        </div>
+        <div class="card cta-row">
+          <div>
+            <div class="cta-t">设备接入中心</div>
+            <div class="cta-s">智能家电一键绑定 / 非智能手动录入</div>
+          </div>
+          <button class="btn ghost">添加设备</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 碳足迹 ============ -->
+    <section class="page" id="page-carbon">
+      <header class="appbar"><div class="appbar-title"><div class="hi">碳足迹核算</div><div class="sub">本月 · 多场景</div></div></header>
+      <div class="scroll">
+        <div class="card hero small">
+          <div class="hero-label">本月家庭碳足迹</div>
+          <div class="hero-value">642 <span class="unit">kg CO₂e</span></div>
+          <div class="hero-equ">较上月 ↓ 8.3%</div>
+        </div>
+        <div class="seg">
+          <button class="seg-b active">自动核算</button>
+          <button class="seg-b">手动核算</button>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>场景细分</span></div>
+          <div class="scn"><span class="scn-l">⚡ 用电</span><span class="scn-v">260 kg</span><div class="scn-bar"><i style="width:40%"></i></div></div>
+          <div class="scn"><span class="scn-l">🚗 出行</span><span class="scn-v">150 kg</span><div class="scn-bar"><i style="width:23%"></i></div></div>
+          <div class="scn"><span class="scn-l">🍖 饮食</span><span class="scn-v">120 kg</span><div class="scn-bar"><i style="width:19%"></i></div></div>
+          <div class="scn"><span class="scn-l">🔥 燃气</span><span class="scn-v">72 kg</span><div class="scn-bar"><i style="width:11%"></i></div></div>
+          <div class="scn"><span class="scn-l">📦 购物</span><span class="scn-v">40 kg</span><div class="scn-bar"><i style="width:7%"></i></div></div>
+        </div>
+        <div class="card cta-row">
+          <div><div class="cta-t">细分场景碳核算</div><div class="cta-s">高级版功能 · 精准到出行/饮食/快递</div></div>
+          <button class="btn gold">开通</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 社区低碳 ============ -->
+    <section class="page" id="page-community">
+      <header class="appbar"><div class="appbar-title"><div class="hi">社区低碳</div><div class="sub">阳光社区</div></div></header>
+      <div class="scroll">
+        <div class="card hero small green">
+          <div class="hero-label">社区本月总减排</div>
+          <div class="hero-value">12,840 <span class="unit">kg CO₂e</span></div>
+          <div class="hero-equ">参与家庭 328 / 560</div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>社区减排榜</span><span class="tag">本周</span></div>
+          <div class="rank-row"><span class="rk">1</span><span class="rn">3号楼 张女士</span><span class="rv">2,010 kg</span></div>
+          <div class="rank-row"><span class="rk">2</span><span class="rn">5号楼 低碳达人李先生</span><span class="rv">1,640 kg</span></div>
+          <div class="rank-row me"><span class="rk">3</span><span class="rn">我的家庭</span><span class="rv">1,286 kg</span></div>
+          <div class="rank-row"><span class="rk">4</span><span class="rn">2号楼 王阿姨</span><span class="rv">1,102 kg</span></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>低碳活动 / 科普讲座</span><span class="more">更多 ›</span></div>
+          <div class="act"><div class="act-d">08-20</div><div class="act-b"><div class="act-t">家庭节能改造沙龙</div><div class="act-s">社区中心 · 已报名 42 人</div></div><button class="btn ghost sm">报名</button></div>
+          <div class="act"><div class="act-d">08-25</div><div class="act-b"><div class="act-t">旧物循环市集</div><div class="act-s">中心花园 · 已报名 18 人</div></div><button class="btn ghost sm">报名</button></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>社区低碳设施地图</span></div>
+          <div class="map-box">
+            <svg viewBox="0 0 340 200" class="map-svg" xmlns="http://www.w3.org/2000/svg">
+              <rect width="340" height="200" fill="#eef5ef"/>
+              <rect x="0" y="88" width="340" height="24" fill="#ffffff" opacity="0.95"/>
+              <rect x="150" y="0" width="24" height="200" fill="#ffffff" opacity="0.95"/>
+              <rect x="22" y="20" width="46" height="42" rx="6" fill="#cfe8d6"/>
+              <rect x="222" y="20" width="46" height="42" rx="6" fill="#cfe8d6"/>
+              <rect x="22" y="140" width="46" height="42" rx="6" fill="#cfe8d6"/>
+              <rect x="222" y="140" width="46" height="42" rx="6" fill="#cfe8d6"/>
+              <g transform="translate(100,52)"><circle r="15" fill="#16a34a"/><text y="6" font-size="15" text-anchor="middle">🔋</text></g>
+              <text x="100" y="80" text-anchor="middle" font-size="10" fill="#0f1f17">充电桩</text>
+              <g transform="translate(205,118)"><circle r="15" fill="#16a34a"/><text y="6" font-size="15" text-anchor="middle">♻️</text></g>
+              <text x="205" y="146" text-anchor="middle" font-size="10" fill="#0f1f17">回收箱</text>
+              <g transform="translate(70,150)"><circle r="15" fill="#16a34a"/><text y="6" font-size="15" text-anchor="middle">☀️</text></g>
+              <text x="70" y="178" text-anchor="middle" font-size="10" fill="#0f1f17">光伏车棚</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 我的 ============ -->
+    <section class="page" id="page-profile">
+      <header class="appbar"><div class="appbar-title"><div class="hi">我的</div><div class="sub">AeroCarbon Lite</div></div></header>
+      <div class="scroll">
+        <div class="card profile-head">
+          <div class="ph-avatar">绿</div>
+          <div class="ph-info"><div class="ph-name">阳光社区 · 绿先生</div><div class="ph-sub">免费版 · Lv.4 节能先锋</div></div>
+          <button class="btn gold sm">升级</button>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>家庭成员</span><span class="more">管理 ›</span></div>
+          <div class="mem"><span class="mem-a">爸</span><span>父亲</span><span class="mem-r">成员</span></div>
+          <div class="mem"><span class="mem-a">妈</span><span>母亲</span><span class="mem-r">成员</span></div>
+          <div class="mem"><span class="mem-a">子</span><span>孩子</span><span class="mem-r">成员</span></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>家庭目标</span><span class="tag">本月</span></div>
+          <div class="scn"><span class="scn-l">减排目标</span><span class="scn-v">1,500 kg</span><div class="scn-bar"><i style="width:85%"></i></div></div>
+          <div class="scn"><span class="scn-l">打卡天数</span><span class="scn-v">21 天</span><div class="scn-bar"><i style="width:70%"></i></div></div>
+        </div>
+        <div class="card menu">
+          <div class="mi" data-go="report"><span>📊</span>数据报告与证书<i>›</i></div>
+          <div class="mi" data-go="rewards"><span>🎁</span>碳普惠积分<i>›</i></div>
+          <div class="mi" data-go="consultant"><span>🧑‍💼</span>规划师咨询<i>›</i></div>
+          <div class="mi" data-go="aiplan"><span>🧠</span>AI 节能方案<i>›</i></div>
+          <div class="mi"><span>🔔</span>通知设置<i>›</i></div>
+          <div class="mi"><span>🔒</span>隐私与授权<i>›</i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 节能建议（二级） ============ -->
+    <section class="page sub" id="page-tips">
+      <header class="appbar back"><button class="back-btn" data-go="home">‹</button><div class="appbar-title center"><div class="hi">节能建议</div></div></header>
+      <div class="scroll">
+        <div class="card tips-card"><div class="tip-ico">🌡️</div><div><div class="tip-t">空调调高 1℃</div><div class="tip-s">夏季制冷设 26℃，月省电约 8%</div></div></div>
+        <div class="card tips-card"><div class="tip-ico">💡</div><div><div class="tip-t">更换 LED 灯</div><div class="tip-s">全屋 LED 可降照明能耗 60%</div></div></div>
+        <div class="card tips-card"><div class="tip-ico">🚲</div><div><div class="tip-t">短途骑行替代</div><div class="tip-s">3km 内骑行，周减碳约 2.4kg</div></div></div>
+        <div class="card cta-row">
+          <div><div class="cta-t">AI 定制节能方案</div><div class="cta-s">高级版 · 一对一生成家庭计划</div></div>
+          <button class="btn gold">解锁</button>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>我的节能计划</span><span class="tag">打卡 21 天</span></div>
+          <div class="scn"><span class="scn-l">今日完成</span><span class="scn-v">3/5</span><div class="scn-bar"><i style="width:60%"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 规划师咨询（二级） ============ -->
+    <section class="page sub" id="page-consultant">
+      <header class="appbar back"><button class="back-btn" data-go="home">‹</button><div class="appbar-title center"><div class="hi">规划师咨询</div></div></header>
+      <div class="scroll chat">
+        <div class="msg bot">您好，我是您的低碳规划师 🌿 可以为您做家庭节能诊断与方案设计。</div>
+        <div class="msg me">我家夏天电费很高，怎么办？</div>
+        <div class="msg bot">建议先从空调时段优化与待机断电入手，试点期我们可上门采集数据做精准诊断。</div>
+        <div class="msg bot tip">📋 您可预约一次免费上门诊断（试点社区专享）。</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" placeholder="输入您的问题…" />
+        <button class="btn gold sm">发送</button>
+      </div>
+      <div class="sub-foot">
+        <button class="btn ghost block">📅 预约免费上门诊断</button>
+      </div>
+    </section>
+
+    <!-- ============ 碳普惠（二级） ============ -->
+    <section class="page sub" id="page-rewards">
+      <header class="appbar back"><button class="back-btn" data-go="home">‹</button><div class="appbar-title center"><div class="hi">碳普惠</div></div></header>
+      <div class="scroll">
+        <div class="card hero small gold">
+          <div class="hero-label">我的碳积分</div>
+          <div class="hero-value">3,420 <span class="unit">分</span></div>
+          <div class="hero-equ">打卡 + 减排可获积分 · 可兑好礼</div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>积分商城</span></div>
+          <div class="mall">
+            <div class="m"><div class="m-i">🎫</div><div class="m-t">绿植盆栽</div><div class="m-v">800 分</div></div>
+            <div class="m"><div class="m-i">☕</div><div class="m-t">环保杯</div><div class="m-v">600 分</div></div>
+            <div class="m"><div class="m-i">🚌</div><div class="m-t">公交券</div><div class="m-v">500 分</div></div>
+            <div class="m"><div class="m-i">💡</div><div class="m-t">LED 灯</div><div class="m-v">1200 分</div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>成就徽章</span><span class="more">全部 ›</span></div>
+          <div class="badges">
+            <div class="badge">🌱<span>新手上路</span></div>
+            <div class="badge">♻️<span>分类达人</span></div>
+            <div class="badge">🚲<span>绿色出行</span></div>
+            <div class="badge lock">🔒<span>减碳王者</span></div>
+          </div>
+        </div>
+        <div class="card cta-row">
+          <div><div class="cta-t">政府碳普惠对接</div><div class="cta-s">接入地方碳普惠平台</div></div>
+          <button class="btn ghost">去接入</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 数据报告（二级） ============ -->
+    <section class="page sub" id="page-report">
+      <header class="appbar back"><button class="back-btn" data-go="home">‹</button><div class="appbar-title center"><div class="hi">数据报告</div></div></header>
+      <div class="scroll">
+        <div class="card rep"><div class="rep-t">📈 本周节能周报</div><div class="rep-s">减排 42kg · 打卡 7 天 · 等效 2 棵树</div></div>
+        <div class="card rep"><div class="rep-t">📅 月度碳账单</div><div class="rep-s">642 kg CO₂e · 较上月 ↓ 8.3%</div></div>
+        <div class="card rep cert"><div class="rep-t">🏅 家庭减排证书</div><div class="rep-s">累计减排 1,286 kg，感谢您为地球减负</div></div>
+        <div class="card cta-row">
+          <div><div class="cta-t">ESG / 社区报表</div><div class="cta-s">企业端与社区聚合</div></div>
+          <button class="btn ghost">查看</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AI 节能方案（一级页面） ============ -->
+    <section class="page sub" id="page-aiplan">
+      <header class="appbar back"><button class="back-btn" data-go="home">‹</button><div class="appbar-title center"><div class="hi">AI 节能方案</div></div></header>
+      <div class="scroll">
+        <div class="card hero small">
+          <div class="hero-label">专属定制方案</div>
+          <div class="hero-value">阳光社区 3号楼</div>
+          <div class="hero-equ">基于 30 天家庭能耗数据智能生成</div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>智能优化建议</span><span class="more">查看报告 ›</span></div>
+          <div class="card tips-card"><div class="tip-ico">❄️</div><div><div class="tip-t">空调智能调度</div><div class="tip-s">14:00–16:00 预冷，避开高峰，月省电约 12%</div></div><span class="ai-p">−12%</span></div>
+          <div class="card tips-card"><div class="tip-ico">🔥</div><div><div class="tip-t">热水器错峰加热</div><div class="tip-s">夜间储能加热，节省燃气约 8%</div></div><span class="ai-p">−8%</span></div>
+          <div class="card tips-card"><div class="tip-ico">💡</div><div><div class="tip-t">走廊感应照明</div><div class="tip-s">加装人体感应，公共区省电约 15%</div></div><span class="ai-p">−15%</span></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><span>预计年度收益</span></div>
+          <div class="scn"><span class="scn-l">预计省电</span><span class="scn-v">286 kWh</span><div class="scn-bar"><i style="width:70%"></i></div></div>
+          <div class="scn"><span class="scn-l">预计减碳</span><span class="scn-v">210 kg</span><div class="scn-bar"><i style="width:55%"></i></div></div>
+          <div class="scn"><span class="scn-l">预计省钱</span><span class="scn-v">¥320</span><div class="scn-bar"><i style="width:48%"></i></div></div>
+        </div>
+        <div class="sub-foot">
+          <button class="btn gold block">⚡ 生成我的专属方案</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- 底部 Tab 导航 -->
+  <nav class="tabbar">
+    <button class="tab active" data-go="home"><span class="ti">🏠</span><span>首页</span></button>
+    <button class="tab" data-go="energy"><span class="ti">⚡</span><span>能耗</span></button>
+    <button class="tab" data-go="carbon"><span class="ti">🌍</span><span>碳足迹</span></button>
+    <button class="tab" data-go="community"><span class="ti">🏘️</span><span>社区</span></button>
+    <button class="tab" data-go="profile"><span class="ti">👤</span><span>我的</span></button>
+  </nav>
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
